@@ -1,12 +1,2 @@
-#!/usr/bin/env python3
-"""Entrypoint (program/v1): write the One-Liner Groan-Off entry.
-
-The joke itself, the candidate pool it was picked from, and the
-selection scoring live in entry_source.py; this thin wrapper only
-runs it, so the graded program and the documented source stay in sync.
-"""
-
-from entry_source import main
-
-if __name__ == "__main__":
-    main()
+#coding:l1
+import lzma;exec(lzma.decompress('\0\0\0q\0\0\0\0\0\0\0ˆ„àšB¾Šw`ŠÓÕ	ñ |qè\r³êÚÇuË¾âCE*vfAÁdû¬é«lkÿŒg:HÎvûÿ¿ŸMs’î>g kÙCwñûŒ=<±ÿ‹;°¨P“—JÚåá_;×€K@-ÑU\nÊ@Ž3þD”Ï¹GtUÀ3,Rÿ£«ÀTöeÓ	óiŒÀ®—›z+N›^LO”ýèXeäéõJöJË\r‹lØA!kÔ&v ßà<Õ”²<dº”Sb_ÔŽ®¦ñ§Ì¡?0Wñ	…Šÿ_:¶½ÁŽH^³\r¸³ É¨üæô¶Cr|Ýý“f¢´	Î£©Ò6¯‹D…†ëuÀVŸ¾n¨™çlG¾YJë{æ­d±ì|r%d¡FšÇ‡/Rál+IÐ!ÓlÈùªçM<X/_º‡YMá9ù4£¸sAõ\'iÛMZª*Ð,gâNýY”zò‡¯c÷\'tqW¨<.ÀüF¯ãå#ÿ\x009¼¥[h‘YáÀVIÅ>cïïXÙ9lr5œˆƒõ+)Ï>ËŽX: ¥Ýºob¶­h÷õ ›a•º„•Ê/wôÕzÓ‹ù %ì/Ì½\rcÉb9Z‡Ø¢QqLº»iNÞDÇzš>âÌþI3;Bßn%êú‚Ðž6xþÅä|u‹@óÔÊ“lWé{f¸QHCMØÛËÖ:£:ÃrËûlþä–ž¿÷œ§{ï™ÝõGçóTü•àÓÕÄ@–ná•ûI.•ŸÜóç)ö0bà;n‹1íàÖ”hR×9û&L5 Ë”»VEÎ´ô{ï»¥z›Èpµ¼;YàrÈÀV‡²™H%ß1â¬}Ž3jº[Ø®{Äá<@Æ”Ç°p­±\\7+SM‹¶È*mNø.fLp–e?*|"´Ãyš?t!µ“t5YúöxªtfÕèŸT°Ø¡„ICJŠãŒÔ(~œ|>UœO7ùŒŸÆlYŸ3;­·\rbj:æ#WÆ”h”ëXŽóUa_«¡Ã¢Ð¶7Z}sbXÒ$5Ô #ðÂ¦åOC.ªM	 èÚw`ƒÐ”\\Ðžy±G‹zˆqÄ7¬[¾yÖ7\0ƒ„â<ÀŒÃ´Ã¸efe¾˜q-¨Û‹xmóŸ–Aœêíé;Ä´pòÞ¶ 3ìNáÀcÜrKE´VÛ;Á™Ë&Ÿ¢öIjâ™¥í^9ZT¾•Ê!Ù‚ð*[ÒHUn"8ÉÐýBÓ[AE9ì}”ö¤µ«È^w¥dð\nù9¸Z„\0áÓˆûÛôTuŸ8É!81`93\'Âý\\[ýM¤%H8jSŽ<EYV³eÇ6„ü¾¢úBü1½í²t5³]wJÈ€™õÔâˆEçèmï\rù<N§èàÎow’7·÷:Íî3iµÕ¯óéÞ6Õ!/S–7[‹#só§|i›FDû¾]€é\0ÛÍd¸Š4ÖCêØí.[Qœ)r}!ªýA(Þ.B3ÐãS74]Šè\rsý´M{l¥ù­þKÝÑu‰lZ[ÊuÛ«±ßcúKò<ƒ.›¦%‹“Zê‡êvã¼ö­Ýº‰=\0mñXÒ»!;f#’¡¾ýEÑ¢è°ï=ª@Çš™ ¸lPäŽ‘¹³W}ŸKäßÒ¦5¬AQj›cNÊj²Úv©Ö¹v1úÊ|&Õ1šaWUÁŠ÷íÑ)\0¨—¾qa\\‚ W\0{9,¸ÏªmB¡è²ÔíÞ‘fe¢Ö©Í£qœ“AÞÜ¹Èe|<÷\'u{\r!Ú`™\'wä‘$ýŸ¶§£¡€ßuÜV‹O3³E¦6ðèŒWŒ4 äˆu1Þ\'TÝ‰Ýw¼jØUª…|zÑÔêŠïÁÝQ…è¡ôœW±"¤Ït¤vHàÀ[^£aš&Ð¢¨\'ÛÃóá|L:MsýÜæ÷Ü¶Ó¶â¶ñØ”ŸüEªfupëJaZÀº8ÉfzçÈÜÍ0ƒ8Oï{/dJ¹ªÎcÖJï¡¨RâA¼LËs)ÚÿÇ^Ÿ´³ñV(4–_nSX¼~Â•ÍfÓ“ˆ¨žQlþàC¨§\'0Û€š…\0\'ÿbÇ~¨¥ÞÃì¶z †äd©›êOêg²‡_£TlÉŸnî›í?÷…¼Š.Ê®÷´k¯Öm˜¨ÑcÄèJc?o}Þøé\0ôîQ³û´à‚XYˆüÐ¯¦øG «DW²·¨U	K‰µ¼uþð ³ù Kú1Ú«‘(ÎFã0jø“·…‡—9Ÿ4’/owI"é©@-æ¬mý`Ký¦RµÑYPq\nº£`ÇßDŸÑÆî.´î_< ]Z1P	‚ŠµåB$±˜2ú #èµ­½f«¤ÉõÊÉ”«ñ…4ïð;Z‚Í¯\n\\qfç¹±9‡ì'.encode('l1')))
